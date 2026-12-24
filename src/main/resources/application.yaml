@@ -1,3 +1,26 @@
 spring:
   application:
     name: notification-service
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${EMAIL_USERNAME}
+    password: ${EMAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          connectiontimeout: 5000
+          timeout: 3000
+          writetimeout: 5000
+
+mail:
+  sender:
+    email: ${EMAIL_USERNAME}
+    name: ${EMAIL_SENDER_NAME:Notification Service}
+
+server:
+  port: 8082
