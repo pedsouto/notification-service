@@ -14,13 +14,13 @@ spring:
           starttls:
             enable: true
           connectiontimeout: 5000
-          timeout: 3000
+          timeout: 5000
           writetimeout: 5000
 
 mail:
   sender:
     email: ${EMAIL_USERNAME}
-    name: ${EMAIL_SENDER_NAME:Notification Service}
+    name: ${EMAIL_SENDER_NAME:Serviço de notificações}
 
 server:
   port: 8082
