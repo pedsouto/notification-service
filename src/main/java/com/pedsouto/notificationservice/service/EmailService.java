@@ -33,6 +33,10 @@ public class EmailService {
 
     public void sendEmail(TaskDto taskDto) {
 
+        if (taskDto.eventDate() == null) {
+            throw new EmailException("A data da tarefa não foi informada.");
+        }
+
         try {
             MimeMessage message = javaMailSender.createMimeMessage();
 
